@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="logo">⚡ ResumeAI</div>
+    <p class="tagline">Built by Hawk Coders · K.R. Mangalam University</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Analyze Your Resume<br/><span>with AI</span></h1>
+      <p>Paste your resume, pick a job role, and get instant ATS feedback.</p>
+    </section>
+
+    <div class="card">
+
+      <!-- Step 1 -->
+      <div class="step">
+        <label class="step-label"><span class="num">1</span> Paste Your Resume Text</label>
+        <textarea id="resumeInput" placeholder="Paste your full resume here...
+Example:
+John Doe | john@email.com
+Skills: HTML, CSS, JavaScript, React, Node.js
+Education: B.Tech CSE - XYZ University (2025)
+Projects: Portfolio Website, Todo App..."></textarea>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <label class="step-label"><span class="num">2</span> Select Job Role</label>
+        <select id="jobRole">
+          <option value="">-- Choose a job role --</option>
+          <option value="Full Stack Developer">Full Stack Developer</option>
+          <option value="Frontend Developer">Frontend Developer</option>
+          <option value="Backend Developer">Backend Developer</option>
+          <option value="Data Analyst">Data Analyst</option>
+          <option value="Machine Learning Engineer">Machine Learning Engineer</option>
+          <option value="UI/UX Designer">UI/UX Designer</option>
+          <option value="DevOps Engineer">DevOps Engineer</option>
+          <option value="Android Developer">Android Developer</option>
+        </select>
+      </div>
+
+      <!-- Analyze Button -->
+      <button id="analyzeBtn" onclick="analyzeResume()">
+        <span id="btnText">Analyze Resume →</span>
+        <span id="btnLoader" class="hidden">Analyzing...</span>
+      </button>
+
+      <!-- Error Message -->
+      <div id="errorMsg" class="error hidden"></div>
+
+    </div>
+
+    <!-- Results Section -->
+    <div id="results" class="results hidden">
+      <h2>Your Analysis</h2>
+      <div id="resultsContent" class="results-content"></div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Minor Project · CSE Full Stack Section B · January 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
